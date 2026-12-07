@@ -137,11 +137,12 @@ Data models expressed in JSON Structure.
 - [Arlula Tasking Search Request Structure](https://apis.io/json-structure/arlula/arlula-tasking-search-request-structure/)
 - [Arlula Test Response Structure](https://apis.io/json-structure/arlula/arlula-test-response-structure/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Arlula Api Context](https://apis.io/jsonld/arlula/arlula-api-context/)
+- [Arlula Context](https://apis.io/jsonld/arlula/arlula-context/)
 
 #### Vocabulary (1)
 
@@ -187,11 +188,12 @@ Postman and Open Collection request collections.
 - [Arlula Archive Orders API](https://apis.io/collections/arlula/postman-arlula-orders-api/)
 - [Arlula Archive Tasking API](https://apis.io/collections/arlula/postman-arlula-tasking-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Arlula — jsonschema rules](https://apis.io/rules/arlula/arlula-jsonschema-spectral-rules/)
+- [Arlula API Rules](https://apis.io/rules/arlula/arlula-rules/)
 - [Arlula API Rules](https://apis.io/rules/arlula/arlula-spectral-rules/)
 
 #### Security (2)
@@ -226,12 +228,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://arlula.com/)
 - [Documentation](https://arlula.com/documentation/)
 - [Getting started](https://arlula.com/documentation/)
+- [Sign up](https://dashboard.arlula.com/signup/thanks)
 - [Blog](https://arlula.com/news)
+- [Terms of service](https://www.arlula.com/terms-of-service)
+- [Privacy policy](https://www.arlula.com/privacy-policy)
 - [GitHub](https://github.com/Arlula)
 
 ## API Evangelist rating
 
-**Kin Score 29.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.4** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -242,7 +247,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 46.4 |
 | Access clarity | 7.9 |
 
-**Agent readiness 30.4** — agent-ready
+**Agent readiness 31.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -265,6 +270,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
